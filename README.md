@@ -1,4 +1,4 @@
-# Austo Automotors
+# Austo Automotors Case Study
 Data-driven Insights using Python Project
 
 ## Context
